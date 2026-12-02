@@ -173,7 +173,7 @@ function enterSite() {
 (function boot() {
   const fill = $('#boot-fill');
   if (logged) { fill.style.width = '39.93%'; setTimeout(finishBoot, 400); return; }   // already entered this session
-  const ready = () => $('#boot').classList.add('ready');                               // show PRESS START, wait for a press
+  const ready = () => $('#boot').classList.add('ready');                               // show "press start", wait for a press
   if (matchMedia('(prefers-reduced-motion: reduce)').matches) { fill.style.width = '39.93%'; ready(); return; }
   let i = 0;
   const tick = () => {
